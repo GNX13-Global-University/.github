@@ -26,8 +26,8 @@
 
 | Resource | Platform | Permanent Link / DOI |
 | :--- | :--- | :--- |
-| **1. Main Whitepaper & Simulation Code** | Zenodo (CERN) | [https://doi.org](https://doi.org) |
-| **2. Foundation Core Curriculum (Modules 01–04)** | Zenodo (CERN) | [https://doi.org](https://doi.org) |
+| **1. Main Whitepaper & Simulation Code** | Zenodo (CERN) | [10.5281/zenodo.25742551](https://doi.org) |
+| **2. Foundation Core Curriculum (Modules 01–04)** | Zenodo (CERN) | [10.5281/zenodo.25751133](https://doi.org) |
 | **3. Live Interactive Learning Simulator** | Hugging Face Spaces | [Launch Live App](https://huggingface.co) |
 | **4. 2D Biophysics Virtual Lab (`Fractal Rdt`)** | Hugging Face Spaces | [Explore Virtual Lab](https://huggingface.co) |
 
