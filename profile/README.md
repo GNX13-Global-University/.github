@@ -6,7 +6,8 @@
 ---
 
 ### 🚀 Official All-in-One University Portal (Live Website)
-👉 **Visit Live Campus & Open Skills Passport Generator:** https://github.io
+👉 **Visit Live Campus & Open Skills Passport Generator:** https://gnx13-global-university.github.io/GNX13-Portal/
+
 
 ---
 
@@ -14,11 +15,11 @@
 
 | Resource | Platform | Direct Link |
 | :--- | :--- | :--- |
-| **1. All-in-One University Portal** | GitHub Pages | https://github.io |
-| **2. Main Whitepaper & Simulation Code** | Zenodo (CERN) | https://zenodo.org |
-| **3. Foundation Core Curriculum (Modules 01–04)** | Zenodo (CERN) | https://zenodo.org |
-| **4. GNX-13 Joy-Learning Simulator** | Hugging Face | https://huggingface.co |
-| **5. 2D Biophysics Virtual Lab (`Fractal RDT`)** | Hugging Face | https://huggingface.co |
+| **1. All-in-One University Portal** | GitHub Pages | https://gnx13-global-university.github.io/GNX13-Portal/ |
+| **2. Main Whitepaper & Simulation Code** | Zenodo (CERN) | https://zenodo.org/records/25742551|
+| **3. Foundation Core Curriculum (Modules 01–04)** | Zenodo (CERN) | https://zenodo.org/records/25751133 |
+| **4. GNX-13 Joy-Learning Simulator** | Hugging Face | https://huggingface.co/spaces/sayandeep-rdt/gnx13-learning-simulator |
+| **5. 2D Biophysics Virtual Lab (`Fractal RDT`)** | Hugging Face | https://huggingface.co/spaces/sayandeep-rdt/fractal-rdt-simulator |
 
 ---
 
@@ -38,12 +39,14 @@
 * **Module 03 (`GNX13-CORE-103`):** From Curiosity to Open Publishing
 * **Module 04 (`GNX13-CORE-104`):** Capstone Creation, Cloud Labs & Open Skills Passport
 
-*(All 4 modules and instructional diagrams are freely available at: https://zenodo.org)*
+*(All 4 modules and instructional diagrams are freely available at: https://zenodo.org/records/25751133)*
+
 
 ---
 
 ### 👤 Lead Architect & License
 * **Lead Architect:** Sayandeep Das (Independent Researcher, Moyna, Purba Medinipur, West Bengal, 721629, India)
-* **ORCID:** https://orcid.org
+* **ORCID:** https://orcid.org/0009-0008-7242-1310
+
 * **License:** Openly shared under **CC BY 4.0 International** & **MIT License**.
 
